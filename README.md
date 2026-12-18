@@ -10,6 +10,10 @@ status](https://www.r-pkg.org/badges/version/BMRSr)](https://cran.r-project.org/
 status](https://codecov.io/gh/ARawles/BMRSr/branch/master/graph/badge.svg)](https://codecov.io/github/ARawles/BMRSr?branch=master)
 [![](https://cranlogs.r-pkg.org/badges/BMRSr)](https://cran.r-project.org/package=BMRSr)
 
+
+This package has been deprecated.
+
+
 ## Overview
 
 The goal of BMRSr is to provide wrapper functions to make use of the
